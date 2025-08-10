@@ -1,0 +1,9 @@
+proxies:
+  - name: "SS-IPv6"
+    type: ss
+    server: hinet.teemo.host
+    port: 10003
+    cipher: chacha20-ietf-poly1305
+    password: CtM8RgKK3pDsiFfv
+    udp: true
+    ipv6: true
